@@ -105,7 +105,8 @@ loadReleases()
 
 const SENTENCES = [
   "Cześć Kasiu, przesuwamy spotkanie na czwartek na 15:00. Plan wyślę Ci wieczorem.",
-  "Proszę o fakturę na firmę i potwierdzenie terminu dostawy.",
+  // No-break spaces keep one-letter words off line ends; \s still counts them.
+  "Proszę o fakturę na firmę i potwierdzenie terminu dostawy.",
   "Zażółć gęślą jaźń. Polskie znaki wychodzą bez poprawiania.",
 ];
 
